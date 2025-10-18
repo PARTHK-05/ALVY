@@ -1,0 +1,691 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: #121212;
+  font-family: sans-serif;
+  color: #F4F2ED;
+  font-size: clamp(14px, 1vw, 18px);
+}
+
+section {
+  max-width: 1900px;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+}
+main nav {
+  width: 100%;
+  display: flex;
+  padding: 1rem 2rem;
+  justify-content: space-between;
+  align-items: center;
+  text-transform: uppercase;
+}
+main nav .logo {
+  width: 50%;
+}
+main nav .pages {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+main nav .pages .box {
+  padding: 0.6rem;
+  border: 1px solid gray;
+  border-radius: 1rem;
+  text-align: center;
+  font-weight: 10;
+  font-size: 0.9rem;
+}
+main nav .pages .box:nth-child(2) {
+  background-color: #CEBD63;
+  color: black;
+}
+main section.view1 {
+  width: 100%;
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+main section.view1 .top {
+  width: 100%;
+}
+main section.view1 .top img {
+  width: 100%;
+  border-radius: 0.7rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section.view1 .bottom {
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: #1E1E1E;
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+}
+main section.view1 .bottom .bottom-header h2 {
+  font-size: 0.9rem;
+}
+main section.view1 .bottom .bottom-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  gap: 15px;
+}
+main section.view1 .bottom .bottom-footer h1 {
+  font-size: 2.8rem;
+  font-weight: 10;
+  text-transform: capitalize;
+  line-height: 1.2;
+}
+main section.view1 .bottom .bottom-footer p {
+  font-size: 1.2rem;
+  color: gray;
+  line-height: 1.5;
+  opacity: 0.6;
+}
+main section.view1 .bottom .bottom-footer .our-story-div {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 1rem;
+}
+main section.view1 .bottom .bottom-footer .our-story-div .ri-arrow-down-line {
+  background-color: #292929;
+  padding: 0.5rem;
+  border-radius: 100%;
+  border: 0.5px solid #494949;
+}
+main section.view1 .bottom .bottom-footer .our-story-div h2 {
+  font-size: 1rem;
+}
+main section.view2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  padding: 1rem;
+}
+main section.view2 .details-of-website {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 1rem;
+}
+main section.view2 .details-of-website .details-top, main section.view2 .details-of-website .details-bottom {
+  display: flex;
+}
+main section.view2 .details-of-website .details-top .details, main section.view2 .details-of-website .details-bottom .details {
+  width: 50%;
+  text-transform: uppercase;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0rem 1rem;
+}
+main section.view2 .details-of-website .details-top .details h3, main section.view2 .details-of-website .details-bottom .details h3 {
+  color: #999895;
+  font-size: 1rem;
+}
+main section.view2 .details-of-website .details-top .details h1, main section.view2 .details-of-website .details-bottom .details h1 {
+  color: #F4F2ED;
+  font-size: 2rem;
+  font-weight: 100;
+}
+main section.view3 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 1rem;
+}
+main section.view3 .top {
+  width: 100%;
+}
+main section.view3 .top img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+main section.view3 .bottom {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  background-color: #1E1E1E;
+  border-radius: 10px;
+}
+main section.view3 .bottom .bottom-top {
+  font-size: 1rem;
+}
+main section.view3 .bottom .bottom-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+main section.view3 .bottom .bottom-footer h1 {
+  font-size: 2.5rem;
+  font-weight: 10;
+}
+main section.view3 .bottom .bottom-footer p {
+  font-size: 1.1rem;
+  color: gray;
+  line-height: 1.5;
+}
+main section.view4 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 1rem;
+}
+main section.view4 .top {
+  width: 100%;
+}
+main section.view4 .top img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+main section.view4 .bottom {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  background-color: #1E1E1E;
+  border-radius: 10px;
+}
+main section.view4 .bottom .bottom-top {
+  font-size: 1rem;
+}
+main section.view4 .bottom .bottom-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+main section.view4 .bottom .bottom-footer h1 {
+  font-size: 2.5rem;
+  font-weight: 10;
+}
+main section.view4 .bottom .bottom-footer p {
+  font-size: 1.1rem;
+  color: gray;
+  line-height: 1.5;
+}
+main .team-heading {
+  text-transform: uppercase;
+  text-align: left;
+  padding: 1rem;
+  width: 100%;
+}
+main .team-heading h1 {
+  font-size: 2rem;
+  text-align: left;
+  font-weight: 10;
+}
+main section.view5 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+main section.view5 .image-view5 {
+  position: relative;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+main section.view5 .image-view5 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+main section.view5 .image-view5 .social-icons {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+main section.view5 .image-view5 .social-icons i {
+  color: white;
+  border-radius: 50%;
+  font-size: 1rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  background-color: #494949;
+}
+main section.view5 .image-view5 .social-icons i:hover {
+  background: white;
+  color: black;
+}
+main section.view5 .image-view5 .info-box {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  background: rgba(255, 255, 255, 0.15);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+main section.view5 .image-view5 .info-box h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+main section.view5 .image-view5 .info-box span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+main section.view6 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding-top: 1rem;
+}
+main section.view6 .top {
+  width: 100%;
+}
+main section.view6 .top img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 10px;
+}
+main section.view6 .bottom {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  background-color: #1E1E1E;
+  border-radius: 10px;
+}
+main section.view6 .bottom .bottom-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+main section.view6 .bottom .bottom-top h3 {
+  font-size: 1rem;
+}
+main section.view6 .bottom .bottom-top h1 {
+  font-size: 2rem;
+  line-height: 1.5;
+  font-weight: 100;
+  letter-spacing: 0.1rem;
+}
+main section.view6 .bottom .bottom-footer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+main section.view6 .bottom .bottom-footer i {
+  padding: 0.5rem;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+main section.view6 .bottom .bottom-footer h4 {
+  text-transform: uppercase;
+  font-weight: 400;
+}
+main section.view7 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.3rem;
+  background-color: #CEBD63;
+  border-radius: 10px;
+  margin-top: 1rem;
+}
+main section.view7 h5 {
+  font-size: 1.2rem;
+  color: #121212;
+}
+main section.view7 h1 {
+  font-size: 3.1rem;
+  font-weight: 10;
+  color: black;
+  text-transform: uppercase;
+}
+main section.view7 button {
+  padding: 1rem 3rem;
+  color: #F4F2ED;
+  background-color: black;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+main section.view8 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0rem;
+  margin-top: 1rem;
+}
+main section.view8 .left {
+  width: 100%;
+  height: 10rem;
+  background-color: #1E1E1E;
+  padding: 1rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: space-between;
+}
+main section.view8 .left h1 {
+  font-size: 1.6rem;
+}
+main section.view8 .left .icons {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+}
+main section.view8 .left .icons i {
+  padding: 0.7rem;
+  border-radius: 100%;
+  border: 1px solid gray;
+  background-color: #494949;
+}
+main section.view8 .top {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  text-transform: uppercase;
+  background-color: #1E1E1E;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+main section.view8 .top .top-left, main section.view8 .top .top-right, main section.view8 .top .top-center {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+main section.view8 .top .top-left h1, main section.view8 .top .top-right h1, main section.view8 .top .top-center h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  color: #abaaa6;
+}
+main section.view8 .top .top-left h4, main section.view8 .top .top-right h4, main section.view8 .top .top-center h4 {
+  font-size: 1.1rem;
+  font-weight: 100;
+  color: #928181;
+}
+main section.view8 .top .top-left button, main section.view8 .top .top-right button, main section.view8 .top .top-center button {
+  width: 50%;
+  padding: 1rem;
+  background-color: #CEBD63;
+  border-radius: 0.7rem;
+  font-size: 1rem;
+}
+main section.view8 .bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+  background-color: #1E1E1E;
+  text-transform: uppercase;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+main section.view8 .bottom .bottom-top h2 {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+main section.view8 .bottom .bottom-footer h2 {
+  font-size: 1.1rem;
+}
+main section.view8 .bottom .bottom-footer i {
+  padding: 0.6rem;
+  border: 1px solid gray;
+  background-color: #928181;
+  border-radius: 100%;
+}
+
+@media (min-width: 900px) {
+  main nav {
+    width: 100%;
+  }
+  main nav .pages {
+    width: 35%;
+    justify-content: space-evenly;
+  }
+  main nav .pages .box {
+    padding: 1.5rem 2rem;
+  }
+  main section.view1 {
+    flex-direction: row;
+  }
+  main section.view1 .top {
+    height: full;
+    width: 50%;
+  }
+  main section.view1 .top img {
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  main section.view1 .bottom {
+    padding: 5rem;
+    width: 50%;
+    justify-content: space-between;
+    gap: 10rem;
+  }
+  main section.view1 .bottom .bottom-header h2 {
+    font-size: 1.3rem;
+    font-weight: 500;
+  }
+  main section.view1 .bottom .bottom-footer {
+    padding-top: 2rem;
+  }
+  main section.view1 .bottom .bottom-footer h1 {
+    font-size: 4.5rem;
+    font-weight: 50;
+  }
+  main section.view1 .bottom .bottom-footer p {
+    font-size: 1.5rem;
+  }
+  main section.view1 .bottom .bottom-footer .our-story-div {
+    margin-top: 2.1rem;
+  }
+  main section.view1 .bottom .bottom-footer .our-story-div .ri-arrow-down-line {
+    padding: 0.5rem;
+    font-size: 1rem;
+  }
+  main section.view1 .bottom .bottom-footer .our-story-div h2 {
+    font-size: 1rem;
+  }
+  main section.view2 {
+    padding: orem 5rem;
+  }
+  main section.view2 .details-of-website {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+  main section.view2 .details-of-website .details-top, main section.view2 .details-of-website .details-bottom {
+    width: 50%;
+    justify-content: space-evenly;
+  }
+  main section.view2 .details-of-website .details-top .details h3, main section.view2 .details-of-website .details-bottom .details h3 {
+    font-size: 0.8rem;
+  }
+  main section.view2 .details-of-website .details-top .details h1, main section.view2 .details-of-website .details-bottom .details h1 {
+    font-size: 3rem;
+  }
+  main section.view3 {
+    flex-direction: row-reverse;
+  }
+  main section.view3 .top, main section.view3 .bottom {
+    width: 50%;
+  }
+  main section.view3 .top {
+    height: full;
+    width: 50%;
+  }
+  main section.view3 .top img {
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  main section.view3 .bottom {
+    justify-content: space-between;
+    padding: 5rem;
+  }
+  main section.view3 .bottom .bottom-top {
+    font-size: 1rem;
+  }
+  main section.view3 .bottom .bottom-footer {
+    padding-top: 7rem;
+  }
+  main section.view3 .bottom .bottom-footer h1 {
+    font-size: 4rem;
+  }
+  main section.view3 .bottom .bottom-footer p {
+    font-size: 1.3rem;
+    -moz-columns: 2;
+         columns: 2;
+    line-height: 1.6;
+  }
+  main section.view4 {
+    flex-direction: row;
+  }
+  main section.view4 .top, main section.view4 .bottom {
+    width: 50%;
+  }
+  main section.view4 .top {
+    height: full;
+    width: 50%;
+  }
+  main section.view4 .top img {
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  main section.view4 .bottom {
+    justify-content: space-between;
+    padding: 5rem;
+  }
+  main section.view4 .bottom .bottom-top {
+    font-size: 1rem;
+  }
+  main section.view4 .bottom .bottom-footer {
+    padding-top: 7rem;
+  }
+  main section.view4 .bottom .bottom-footer h1 {
+    font-size: 4rem;
+  }
+  main section.view4 .bottom .bottom-footer p {
+    font-size: 1.3rem;
+    -moz-columns: 2;
+         columns: 2;
+    line-height: 1.6;
+  }
+  main section.view5 {
+    width: 100%;
+    flex-direction: row;
+    padding: 1rem 0rem;
+  }
+  main section.view6 {
+    width: 100%;
+    flex-direction: row;
+  }
+  main section.view6 .top, main section.view6 .bottom {
+    width: 50%;
+  }
+  main section.view6 .bottom {
+    padding: 4rem;
+    justify-content: space-between;
+  }
+  main section.view7 {
+    position: relative;
+    gap: 5rem;
+    padding-left: 5rem;
+  }
+  main section.view7 h1 {
+    font-size: 3.5rem;
+    width: 50%;
+  }
+  main section.view7 button {
+    position: absolute;
+    width: 20%;
+    right: 1rem;
+    bottom: 1.5rem;
+  }
+  main section.view8 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 450px 1fr;
+    margin-bottom: 4rem;
+    grid-template-areas: "left top" "left bottom";
+  }
+  main section.view8 .left {
+    grid-area: left;
+    height: 100%;
+    padding: 3rem;
+  }
+  main section.view8 .top {
+    grid-area: top;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: row;
+    gap: 13rem;
+    align-items: start;
+    padding: 4rem;
+  }
+  main section.view8 .top .top-left button {
+    padding: 1rem;
+    width: 100%;
+  }
+  main section.view8 .bottom {
+    grid-area: bottom;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 3rem 2rem;
+  }
+}/*# sourceMappingURL=style.css.map */
